@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-container">
+            <div class="quiz-header">
+                <h1>JavaScript Quiz</h1>
+                <div class="score">
+                    <span>Score: <span id="score">0</span></span>
+                    <span>/ <span id="total">10</span></span>
+                </div>
+                <div class="timer">
+                    Time: <span id="timer">60</span>s
+                </div>
+            </div>
+
+            <div id="quiz-content">
+                <!-- Questions will be dynamically loaded here -->
+            </div>
+
+            <div id="result-screen" class="hidden">
+                <h2>Quiz Completed!</h2>
+                <div class="final-score">
+                    Your Score: <span id="final-score">0</span> / 10
+                </div>
+                <div class="percentage">
+                    <span id="percentage">0</span>%
+                </div>
+                <button id="restart-btn" class="btn">Restart Quiz</button>
+            </div>
+
+            <button id="start-btn" class="btn start-btn">Start Quiz</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
